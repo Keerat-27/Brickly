@@ -25,6 +25,7 @@ export const BadgesPage = () => {
 <Badge variant="success">Success</Badge>
 <Badge variant="warning">Warning</Badge>
 <Badge variant="info">Info</Badge>
+<Badge variant="destructive-soft">Failed</Badge>
 <Badge variant="muted">Muted</Badge>
 <Badge shape="square" variant="outline">Square</Badge>`}
       >
@@ -35,6 +36,7 @@ export const BadgesPage = () => {
         <Badge variant="success">Success</Badge>
         <Badge variant="warning">Warning</Badge>
         <Badge variant="info">Info</Badge>
+        <Badge variant="destructive-soft">Failed</Badge>
         <Badge variant="muted">Muted</Badge>
         <Badge shape="square" variant="outline">Square</Badge>
       </ComponentSection>
