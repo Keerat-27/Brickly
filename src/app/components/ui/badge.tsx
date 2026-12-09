@@ -23,6 +23,9 @@ const badgeVariants = cva(
         warning:
           "border-warning/25 bg-warning-soft text-foreground [&>svg]:text-warning",
         info: "border-info/25 bg-info-soft text-foreground [&>svg]:text-info",
+        // The tinted counterpart of `destructive` (which stays solid for counters).
+        "destructive-soft":
+          "border-destructive/25 bg-destructive-soft text-foreground [&>svg]:text-destructive",
         muted:
           "border-transparent bg-muted text-muted-foreground",
       },
