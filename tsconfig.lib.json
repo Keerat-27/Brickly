@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "allowImportingTsExtensions": false,
+    "declaration": true,
+    "declarationMap": false,
+    "sourceMap": false,
+    "outDir": "lib",
+    "rootDir": "src/app/components/ui",
+    "types": [],
+    "paths": {}
+  },
+  "include": ["src/app/components/ui/**/*.ts", "src/app/components/ui/**/*.tsx"],
+  "exclude": [
+    "src/app/components/ui/CodeBlock.tsx",
+    "src/app/components/ui/ComponentSection.tsx",
+    "src/app/components/ui/PageHeader.tsx",
+    "src/app/components/ui/buildFullExample.ts",
+    "src/app/components/ui/shadcn-registry.ts",
+    "src/app/components/ui/transformImportPaths.ts",
+    "src/app/components/ui/**/*.test.ts",
+    "src/app/components/ui/**/*.test.tsx"
+  ]
+}
