@@ -17,7 +17,7 @@ A browsable React component library and design-system reference built on [shadcn
 
 | Layer | Tools |
 |-------|--------|
-| Framework | React 18, React Router 7 |
+| Framework | React 19, React Router 7 |
 | Build | Vite 6 |
 | Styling | Tailwind CSS 4, CSS variables (`src/styles/theme.css`) |
 | Components | shadcn/ui-style primitives in `src/app/components/ui/` |
@@ -60,6 +60,35 @@ For GitHub Pages (subpath `/Brickly/`), build with:
 GITHUB_PAGES=true npm run build
 ```
 
+## Use Brickly in another project
+
+The primitives in `src/app/components/ui/` are also published as the `brickly` npm package, one entry point per component.
+
+```bash
+pnpm add brickly radix-ui lucide-react
+# plus any optional peers for the components you use: recharts, sonner, vaul, cmdk, ...
+```
+
+```tsx
+import { Button } from "brickly/button";
+import { Dialog, DialogContent } from "brickly/dialog";
+```
+
+The package ships compiled class names, so point Tailwind CSS v4 at it from your main stylesheet (the path is relative to that CSS file):
+
+```css
+@import "tailwindcss";
+@source "../node_modules/brickly/lib";
+```
+
+The components read the CSS variables documented in [design tokens](docs/design-tokens.md) (`--primary`, `--border`, `--popover`, ...). Either define them yourself or import Brickly's defaults with `@import "brickly/theme.css";`.
+
+### Releasing
+
+1. Bump `version` in `package.json` (`npm version patch|minor|major`).
+2. Run `npm publish`. `prepublishOnly` runs typecheck, tests and `build:lib` first.
+3. In each app, run `pnpm up brickly` to pick up the new version.
+
 ## Scripts
 
 | Command | Description |
@@ -71,6 +100,7 @@ GITHUB_PAGES=true npm run build
 | `npm run test:watch` | Run Vitest in watch mode |
 | `npm run lint` | Run ESLint (includes jsx-a11y rules) |
 | `npm run typecheck` | Run TypeScript without emitting files |
+| `npm run build:lib` | Compile the components into `lib/` for the npm package |
 
 ## Project structure
 
@@ -168,4 +198,4 @@ UI components are based on [shadcn/ui](https://ui.shadcn.com/) (MIT). See [ATTRI
 
 ## License
 
-Refer to repository ownership and `ATTRIBUTIONS.md` for third-party terms. shadcn/ui components retain their MIT license as noted in attributions.
+Brickly is released under the [MIT License](LICENSE). The shadcn/ui components it builds on are also MIT; see [ATTRIBUTIONS.md](ATTRIBUTIONS.md) for third-party terms and image credits.
