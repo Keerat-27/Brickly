@@ -71,13 +71,13 @@ export const CardsPage = () => {
 
       <ComponentSection
         title="Stat Cards"
-        description="Display key metrics with trend indicators."
+        description={`Display key metrics with trend indicators. Pass size="sm" for dense dashboards.`}
         source="shadcn"
         shadcnComponent="card"
         code={`import { Card, CardHeader, CardContent, CardAction } from "@/components/ui/card";
 
-<Card className="w-52">
-  <CardHeader className="items-center pb-2">
+<Card size="sm" className="w-52">
+  <CardHeader className="items-center">
     <span className="text-sm text-muted-foreground">Total Revenue</span>
     <CardAction>
       <div className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-muted">
@@ -86,16 +86,16 @@ export const CardsPage = () => {
     </CardAction>
   </CardHeader>
   <CardContent>
-    <p className="text-2xl text-foreground">$45,231</p>
-    <p className="text-sm text-green-600 mt-0.5 flex items-center gap-1">
+    <p className="text-2xl font-semibold tracking-tight text-foreground">$45,231</p>
+    <p className="mt-0.5 flex items-center gap-1 text-sm text-success">
       <TrendingUp className="w-3.5 h-3.5" /> +20.1% this month
     </p>
   </CardContent>
 </Card>`}
       >
         {stats.map((stat) => (
-          <Card key={stat.label} className="w-52">
-            <CardHeader className="items-center pb-2">
+          <Card key={stat.label} size="sm" className="w-52">
+            <CardHeader className="items-center">
               <span className="text-sm text-muted-foreground">{stat.label}</span>
               <CardAction>
                 <div className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-muted">
@@ -104,8 +104,8 @@ export const CardsPage = () => {
               </CardAction>
             </CardHeader>
             <CardContent>
-              <p className="text-2xl text-foreground">{stat.value}</p>
-              <p className="text-sm mt-0.5 flex items-center gap-1 text-green-600">
+              <p className="text-2xl font-semibold tracking-tight text-foreground">{stat.value}</p>
+              <p className="mt-0.5 flex items-center gap-1 text-sm text-success">
                 <TrendingUp className="w-3.5 h-3.5" />
                 {stat.trend} this month
               </p>

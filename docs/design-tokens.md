@@ -38,7 +38,7 @@ Defined on `:root` (light) and `.dark` (dark mode):
 
 ### Chart colors
 
-`--chart-1` through `--chart-5` → `bg-chart-1`, `fill-[var(--color-chart-1)]`, etc.
+`--chart-1` through `--chart-6` (the same hue order in light and dark: blue, teal, amber, violet, red, cyan) → `bg-chart-1`, `fill-[var(--color-chart-1)]`, etc.
 
 Used by `ui/chart.tsx` and the Progress radial demo.
 

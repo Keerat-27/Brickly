@@ -10,21 +10,14 @@ import { RadialBarChart, RadialBar, PolarAngleAxis } from "recharts";
 const ColorProgress = ({
   value,
   label,
-  color = "primary",
+  variant = "default",
   size = "md",
 }: {
   value: number;
   label?: string;
-  color?: "primary" | "green" | "blue" | "amber" | "red";
+  variant?: "default" | "success" | "warning" | "destructive" | "muted";
   size?: "sm" | "md" | "lg";
 }) => {
-  const colorClass = {
-    primary: "",
-    green: "[&>div]:bg-green-500",
-    blue: "[&>div]:bg-blue-500",
-    amber: "[&>div]:bg-amber-500",
-    red: "[&>div]:bg-red-500",
-  }[color];
   const heightClass = { sm: "h-1", md: "h-2", lg: "h-3" }[size];
 
   return (
@@ -35,7 +28,7 @@ const ColorProgress = ({
           <span className="text-muted-foreground">{value}%</span>
         </div>
       )}
-      <Progress value={value} className={`${heightClass} ${colorClass}`} />
+      <Progress value={value} variant={variant} className={heightClass} aria-label={label} />
     </div>
   );
 };
@@ -78,21 +71,23 @@ export const ProgressPage = () => {
 
       <ComponentSection
         title="Progress Bars"
-        description="Horizontal bars showing completion percentage with color variants."
+        description="Horizontal bars showing completion percentage. Pick a status colour with the variant prop."
         source="shadcn"
         shadcnComponent="progress"
         code={`import { Progress } from "@/components/ui/progress";
 
 <Progress value={72} />
-<Progress value={88} className="[&>div]:bg-green-500" />
-<Progress value={45} className="[&>div]:bg-blue-500" />`}
+<Progress value={88} variant="success" />
+<Progress value={60} variant="warning" />
+<Progress value={30} variant="destructive" />
+<Progress value={45} variant="muted" />`}
       >
         <div className="flex flex-col gap-5 w-full max-w-sm">
-          <ColorProgress value={72} label="Storage used" color="primary" />
-          <ColorProgress value={45} label="Downloads" color="blue" />
-          <ColorProgress value={88} label="Performance" color="green" />
-          <ColorProgress value={30} label="Errors" color="red" />
-          <ColorProgress value={60} label="Warnings" color="amber" />
+          <ColorProgress value={72} label="Storage used" />
+          <ColorProgress value={88} label="Performance" variant="success" />
+          <ColorProgress value={60} label="Warnings" variant="warning" />
+          <ColorProgress value={30} label="Errors" variant="destructive" />
+          <ColorProgress value={45} label="Unassigned" variant="muted" />
         </div>
       </ComponentSection>
 

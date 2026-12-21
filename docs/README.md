@@ -1,6 +1,6 @@
 # Brickly — Developer Documentation
 
-Internal docs for contributors and maintainers. Brickly is a **documentation site** for a shadcn/ui-style component library — not a publishable npm package.
+Internal docs for contributors and maintainers. Brickly is a shadcn/ui-style component library: a documentation site (this repo's app) plus the `brickly` npm package built from `src/app/components/ui/`. See [Releasing](../README.md#releasing) and [CHANGELOG.md](../CHANGELOG.md).
 
 ## Quick start
 
