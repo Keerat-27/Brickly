@@ -5,18 +5,26 @@ import { cn } from "./utils";
 /**
  * `size="sm"` tightens the card and every slot inside it (padding and gaps
  * 24px → 16px) for dense UIs such as dashboards and lists.
+ *
+ * `variant="muted"` is a quiet, borderless surface for supporting content, so a
+ * page can have one card that matters instead of a wall of equal boxes.
  */
 const Card = ({
   className,
   size = "default",
+  variant = "default",
   ...props
-}: React.ComponentProps<"div"> & { size?: "default" | "sm" }) => {
+}: React.ComponentProps<"div"> & {
+  size?: "default" | "sm";
+  variant?: "default" | "muted";
+}) => {
   return (
     <div
       data-slot="card"
       data-size={size}
+      data-variant={variant}
       className={cn(
-        "group/card flex flex-col gap-6 rounded-xl border bg-card py-6 text-card-foreground shadow-xs data-[size=sm]:gap-4 data-[size=sm]:py-4",
+        "group/card flex flex-col gap-6 rounded-xl border bg-card py-6 text-card-foreground shadow-xs data-[size=sm]:gap-4 data-[size=sm]:py-4 data-[variant=muted]:border-transparent data-[variant=muted]:bg-muted/60 data-[variant=muted]:shadow-none",
         className,
       )}
       {...props}
@@ -41,7 +49,7 @@ const CardTitle = ({ className, ...props }: React.ComponentProps<"h3">) => {
   return (
     <h3
       data-slot="card-title"
-      className={cn("text-base leading-snug font-semibold tracking-tight", className)}
+      className={cn("font-heading text-base leading-snug font-semibold tracking-tight", className)}
       {...props}
     />
   );

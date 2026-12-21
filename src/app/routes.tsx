@@ -38,6 +38,10 @@ const NavigationMenuPage = lazyPage(
   "NavigationMenuPage",
 );
 const ScrollAreaPage = lazyPage(() => import("./pages/ScrollAreaPage"), "ScrollAreaPage");
+const StatPage = lazyPage(() => import("./pages/StatPage"), "StatPage");
+const EmptyPage = lazyPage(() => import("./pages/EmptyPage"), "EmptyPage");
+const ItemPage = lazyPage(() => import("./pages/ItemPage"), "ItemPage");
+const IndicatorsPage = lazyPage(() => import("./pages/IndicatorsPage"), "IndicatorsPage");
 const SeparatorPage = lazyPage(() => import("./pages/SeparatorPage"), "SeparatorPage");
 
 export const appRoutes = [
@@ -78,6 +82,10 @@ export const appRoutes = [
       { path: "menubar", Component: MenubarPage },
       { path: "navigation-menu", Component: NavigationMenuPage },
       { path: "scroll-area", Component: ScrollAreaPage },
+      { path: "stat", Component: StatPage },
+      { path: "empty", Component: EmptyPage },
+      { path: "item", Component: ItemPage },
+      { path: "indicators", Component: IndicatorsPage },
       { path: "separator", Component: SeparatorPage },
     ],
   },

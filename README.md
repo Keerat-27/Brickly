@@ -7,7 +7,7 @@ A browsable React component library and design-system reference built on [shadcn
 
 ## Features
 
-- **33 documentation pages** — Overview, design tokens, and 31 component categories
+- **37 documentation pages** — Overview, design tokens, and 35 component categories
 - **Live previews** — toggle between Preview and Code on every example
 - **Dark mode** — toggle from the header; uses CSS variables from the theme
 - **TypeScript** — full type coverage across pages and UI primitives
@@ -147,6 +147,10 @@ import { Button } from "@/app/components/ui/button";
 | `/charts` | Charts | Bar, line, area, pie with Recharts |
 | `/command` | Command | Inline palette, dialog, empty/loading states |
 | `/date-picker` | Date Picker | Inline, popover, range, disabled |
+| `/empty` | Empty | Empty states with media, copy and actions |
+| `/stat` | Stat | Figures, groups and period-over-period deltas |
+| `/item` | Item | List rows with media, text and actions |
+| `/indicators` | Indicators | Status dot, spinner and keyboard keys |
 | `/forms` | Forms | Input, select, checkbox, switch, radio, react-hook-form |
 | `/progress` | Progress | Bar (shadcn) and radial (chart) |
 | `/resizable` | Resizable | Horizontal, vertical, panel constraints |

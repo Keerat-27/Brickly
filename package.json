@@ -1,6 +1,6 @@
 {
   "name": "brickly",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Brickly UI primitives: Radix + Tailwind CSS v4 components for React.",
   "license": "MIT",
   "type": "module",

@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.3.0
+
+The pieces every dashboard ends up faking with a `div`.
+
+### Added
+
+- `stat`: `StatGroup`, `Stat`, `StatLabel`, `StatValue`, `StatHint`, `StatDelta`.
+  A group shares one surface with hairlines; `StatDelta` separates the direction
+  of a change from whether it is good.
+- `empty`: `Empty` and its header, media, title, description and content slots.
+- `item`: `ItemGroup`, `Item` and slots for list rows, with `outline`, `muted`,
+  `size="sm"`, `interactive` and `asChild`.
+- `status-dot`, `spinner` and `kbd`.
+- `Card` `variant="muted"`: a quiet, borderless surface for supporting content.
+- `TabsList` `variant="line"`: underlined tabs for page-level navigation.
+- `--body-font` and `--heading-font` tokens, with `font-heading`. Set them once and
+  headings, card titles and stats follow.
+
+### Fixed
+
+- `SidebarMenuButton variant="outline"` drew no border: it wrapped full colour
+  tokens in `hsl()`.
+
 ## 0.2.0
 
 Consistency pass: every overlay, floating surface and segmented control now

@@ -154,4 +154,4 @@ Heavy pages (Charts, Carousel, Command) load on demand. Vitest smoke tests in `s
 
 ## Catalog coverage
 
-Brickly documents **33 pages** total: Overview, Design Tokens, and **31 component categories**. All major shadcn primitives under `ui/` are demonstrated on at least one page. See the README component catalog for the full route list.
+Brickly documents **37 pages** total: Overview, Design Tokens, and **35 component categories**. All major shadcn primitives under `ui/` are demonstrated on at least one page. See the README component catalog for the full route list.

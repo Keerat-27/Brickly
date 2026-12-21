@@ -41,6 +41,10 @@
   --chart-5: oklch(0.6 0.2 25);
   --chart-6: oklch(0.65 0.11 220);
   --radius: 0.625rem;
+  /* Set these to restyle type everywhere: headings (h1-h4, card, dialog and stat
+     titles) use --heading-font, everything else --body-font. */
+  --body-font: ui-sans-serif, system-ui, sans-serif;
+  --heading-font: var(--body-font);
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: #030213;
@@ -99,6 +103,8 @@
 }
 
 @theme inline {
+  --font-sans: var(--body-font);
+  --font-heading: var(--heading-font);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -153,7 +159,7 @@
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background font-sans text-foreground;
   }
 
   /**
@@ -163,6 +169,13 @@
 
   html {
     font-size: var(--font-size);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--heading-font);
   }
 
   h1 {
