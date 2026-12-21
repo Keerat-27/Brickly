@@ -108,7 +108,7 @@ const SheetTitle = ({
   return (
     <SheetPrimitive.Title
       data-slot="sheet-title"
-      className={cn("text-lg leading-snug font-semibold tracking-tight", className)}
+      className={cn("font-heading text-lg leading-snug font-semibold tracking-tight", className)}
       {...props}
     />
   );

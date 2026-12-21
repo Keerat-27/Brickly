@@ -108,7 +108,7 @@ In `src/app/pages/OverviewPage.tsx`, add to the `components` array:
 { to: "/charts", label: "Charts", icon: BarChart3, description: "Bar, line, area charts", count: 4 },
 ```
 
-Update the stats row if the total page count changed (currently `"Pages": "33"` in the Overview stats).
+Update the stats row if the total page count changed (currently `"Pages": "37"` in the Overview stats).
 
 ## Step 5 — Verify
 

@@ -99,7 +99,7 @@ const DrawerTitle = ({
   return (
     <DrawerPrimitive.Title
       data-slot="drawer-title"
-      className={cn("text-lg leading-snug font-semibold tracking-tight", className)}
+      className={cn("font-heading text-lg leading-snug font-semibold tracking-tight", className)}
       {...props}
     />
   );

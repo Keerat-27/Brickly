@@ -71,7 +71,7 @@ const components = [
 ];
 
 const stats = [
-  { label: "Pages", value: "33" },
+  { label: "Pages", value: "37" },
   { label: "Variants",   value: "120+" },
   { label: "Dark Mode",  value: "✓" },
   { label: "TypeScript", value: "✓" },
